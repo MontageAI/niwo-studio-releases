@@ -23,13 +23,13 @@ NIWO 目前处于内测阶段，新用户需要领取邀请码注册
 
 ## 下载与登录
 
-在仓库的 Releases 中选择适合你电脑的 **0.0.3** 安装包
+在仓库的 Releases 中选择适合你电脑的 **最新版本** 的安装包
 
 | 设备 | 安装包 |
 | --- | --- |
-| Windows x64 | `NIWO-Studio-0.0.3-win-x64-unsigned.exe` |
-| Mac · Apple 芯片（M 系列） | `NIWO-Studio-0.0.3-mac-arm64-unsigned.dmg` |
-| Mac · Intel 处理器 | `NIWO-Studio-0.0.3-mac-x64-unsigned.dmg` |
+| Windows x64 | `NIWO-Studio-x.x.x-win-x64-unsigned.exe` |
+| Mac · Apple 芯片（M 系列） | `NIWO-Studio-x.x.x-mac-arm64-unsigned.dmg` |
+| Mac · Intel 处理器 | `NIWO-Studio-x.x.x-mac-x64-unsigned.dmg` |
 
 **Windows** 双击安装包，按向导完成安装
 
